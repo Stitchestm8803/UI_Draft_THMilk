@@ -1,0 +1,71 @@
+@import '../custom-variables';
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1rem;
+}
+
+.button-nonbg{
+    background-color: inherit;
+    border: none;
+    color: black;
+    padding: 0 !important;
+    &:hover{
+        background-color: inherit;
+    }
+}
+
+.button-header-left{
+    font-size: 18px;
+    button{
+        color: var(--theme-color-primary);
+        font-size: 20px;
+        margin-right: 8px;
+    }
+}
+
+.button-header-right{
+    button{
+        background-color: rgba(140, 161, 171, 0.2);
+        color: black;
+        height: 28px;
+        padding: 0 7px;
+        font-size: 14px;
+        border-radius: 4px;
+        &:hover{
+            background-color: inherit;
+        }
+    }
+    & button:first-child{
+        margin-right: 8px;
+    }
+}
+
+.header-title{
+    margin-bottom: 8px !important;
+}
+
+.divider{
+    width: 100%;
+    height: 1px;
+    background-color: rgba(140, 161, 171, 0.2);
+    margin-bottom: 24px;
+}
+
+.tab-ctn{
+    ul{ 
+        border: none !important;
+        li{
+            border-bottom: 2px solid rgba(140, 161, 171, 0.6) !important;
+            &.active{
+                border-bottom: 2px solid var(--theme-tab-indicator--background--selected) !important;
+            }
+            a{
+                border: none !important;
+                color: black !important;
+                font-weight: bold !important;
+            }
+        }
+    }
+}

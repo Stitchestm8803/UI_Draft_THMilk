@@ -1,1 +1,16 @@
 @import "custom-variables";
+@import "./component/header-style.scss";
+@import "./component/tongquan-style.scss";
+
+html{
+    font-size: 16px;
+}
+
+.mx-scrollcontainer-middle{
+    padding: 0 36px 0 45px;
+    margin-top: 1rem;
+}
+
+label{
+    margin-bottom: 0 !important;
+}
